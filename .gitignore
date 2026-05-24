@@ -12,6 +12,10 @@ dist
 dist-ssr
 *.local
 
+# Large project media (avoid GitHub push timeouts)
+src/assets/
+
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
